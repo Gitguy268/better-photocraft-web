@@ -13,7 +13,7 @@ heic-rs = { version = "=0.1.5", default-features = false, features = ["std"] }
 
 # The tiles of a HEIC photo decode in parallel on native; wasm stays single-threaded.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-heic-rs = { version = "=0.1.4", default-features = false, features = ["std", "parallel"] }
+heic-rs = { version = "=0.1.5", default-features = false, features = ["std", "parallel"] }
 
 [lints]
 workspace = true
