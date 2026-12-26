@@ -12,7 +12,7 @@ rust-version = "1.95"
 [workspace.dependencies]
 # Used under several `[target]` sections. One version here, because Dependabot raises only the
 # first of several version lines and then the build has two copies.
-heic-rs = { version = "=0.1.5", default-features = false }
+heic-rs = { version = "=0.2.0", default-features = false }
 parley = { version = "0.11", default-features = false }
 resvg = { version = "0.45", default-features = false }
 craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "495e5971bc024aa96e6ed318cb6e7cd3a0103184", features = ["serde"] }
