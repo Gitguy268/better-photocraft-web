@@ -116,6 +116,7 @@ jobs:
           Source, licence and issues: https://github.com/Gitguy268/better-photocraft-web
 
           TXTEOF
+          # shellcheck disable=SC2016 # written to the launcher as is
           printf '#!/bin/sh\ncd "$(dirname "$0")" && exec python3 serve.py\n' > "$pkg/start.command"
           cp "$pkg/start.command" "$pkg/start.sh"
           printf '@echo off\r\ncd /d "%%~dp0"\r\npython serve.py || py serve.py\r\npause\r\n' > "$pkg/start.bat"
